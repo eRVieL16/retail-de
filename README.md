@@ -16,13 +16,8 @@ Retail Lakehouse Platform simulates a multi-store retail operation (synthetic da
 cleaning with distributed processing, business-layer transformation, and orchestrated,
 tested, CI-validated delivery to analytics-ready tables.
 
-The domain — multi-store retail operations — is deliberate: it reflects real experience
-working with 250+ store retail data, so the data quality issues modeled here (missing
-prices, orphan foreign keys, backorder anomalies) are patterns actually seen in retail
-data, not textbook-clean sample data.
-
-*(Catatan: domain retail multi-toko dipilih karena merepresentasikan pengalaman kerja
-nyata, bukan dataset contoh yang sudah bersih dari awal.)*
+The data quality issues modeled here (missing prices, orphan foreign keys, backorder
+anomalies) are common in retail data, unlike textbook-clean samples.
 
 ## Architecture
 
